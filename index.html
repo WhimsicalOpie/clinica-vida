@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Clínica Vida+ | Saúde e Bem-estar</title>
+
+  <!-- Fonte bonita -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f4f8fb;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2a7fba, #4bb3c1);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #2a7fba;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      width: 280px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+      text-align: center;
+    }
+
+    form {
+      max-width: 400px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    input, button {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    button {
+      background-color: #2a7fba;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background-color: #1f5f8a;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #e9f1f7;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Clínica Vida+</h1>
+  <p>Cuidando da sua saúde com qualidade, tecnologia e atenção humana</p>
+</header>
+
+<section>
+  <h2>Nossos Serviços</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="Images/Time.jpg">
+      <div class="card-content">
+        <p>Atendimento médico com profissionais qualificados.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Images/Exames.jpg">
+      <div class="card-content">
+        <p>Exames laboratoriais e de imagem modernos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Nossa Equipe</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="Images/Nurse.jpeg">
+      <div class="card-content">
+        <strong>Dra. Ana Silva</strong>
+        <p>Médica Clínica Geral</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Images/Doctor.jpg">
+      <div class="card-content">
+        <strong>Dr. João Lima</strong>
+        <p>Especialista em Imagem</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Images/Nutri.jpg">
+      <div class="card-content">
+        <strong>Carla Souza</strong>
+        <p>Nutricionista</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Entre em Contato</h2>
+  <form>
+    <input type="text" placeholder="Nome" required>
+    <input type="email" placeholder="E-mail" required>
+    <input type="text" placeholder="Cidade">
+    <input type="text" placeholder="Estado">
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Clínica Vida+ - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
